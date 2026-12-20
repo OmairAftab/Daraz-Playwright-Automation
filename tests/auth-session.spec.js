@@ -1,7 +1,7 @@
 
 const { test, expect } = require('@playwright/test');
 
-test('Open Daraz using saved browser session', async ({ browser }) => {
+test('Open Daraz using saved browser session', {tag : '@auth'}, async ({ browser }) => {
 
   // Create a browser context using saved authentication state
   const context = await browser.newContext({
